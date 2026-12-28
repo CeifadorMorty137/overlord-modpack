@@ -13,33 +13,33 @@
                   },
                   {
                       "path":  "mods/overlord-arsenal-0.1.0.jar",
-                      "sha256":  "a6b7ae8bcb65896a38b5992c661b7853b25b91fc0c6b2fe48b3a480b2ec68d0e",
+                      "sha256":  "684a76c44126f4bd6defd3c24a4d30a23bb6f4bcd2515bfbc8c56b32e1b67021",
                       "url":  "https://raw.githubusercontent.com/CeifadorMorty137/overlord-modpack/main/mods/overlord-arsenal-0.1.0.jar",
-                      "size":  6089887
+                      "size":  6090739
                   },
                   {
                       "path":  "mods/overlord-core-0.1.0.jar",
-                      "sha256":  "a392c9c2fbb57d34f81345264401775b6b5315b1ae8ef442ebc2fe0453c3d385",
+                      "sha256":  "89cf6355a2c13c180a885ab9df800dc1eb8deb0586bb8f71ad70759adfec2e66",
                       "url":  "https://raw.githubusercontent.com/CeifadorMorty137/overlord-modpack/main/mods/overlord-core-0.1.0.jar",
-                      "size":  225925
+                      "size":  230083
                   },
                   {
                       "path":  "mods/overlord-progression-0.1.0.jar",
-                      "sha256":  "81af624d0061f7f390785e4daf5eed6cba190266b040e1ad53f4d83fb6b0e93b",
+                      "sha256":  "11257abe0cd840e8815be8253007485ee9c35f4fc5dcda8075822dcda8455c91",
                       "url":  "https://raw.githubusercontent.com/CeifadorMorty137/overlord-modpack/main/mods/overlord-progression-0.1.0.jar",
-                      "size":  762210
+                      "size":  767236
                   },
                   {
                       "path":  "mods/overlord-realms-0.1.0.jar",
-                      "sha256":  "7d841c827bede07f14bb614b168f0b857d1244ff7cdd011e5e538fd92b469c82",
+                      "sha256":  "b86b876944728a268078f1e01ff27bfec908096f389939664464bfb184050800",
                       "url":  "https://raw.githubusercontent.com/CeifadorMorty137/overlord-modpack/main/mods/overlord-realms-0.1.0.jar",
-                      "size":  334052
+                      "size":  337358
                   },
                   {
                       "path":  "mods/overlord-worlds-0.1.0.jar",
-                      "sha256":  "63c6399bf92dce39c0b995b463505b5372b64b2e1ad24d02bc0ffe91e81d26a7",
+                      "sha256":  "e0d6d6dcf292ce8806d7db312eb81bd1152e25c67173ea1d479ff4efcefba174",
                       "url":  "https://raw.githubusercontent.com/CeifadorMorty137/overlord-modpack/main/mods/overlord-worlds-0.1.0.jar",
-                      "size":  101399
+                      "size":  101668
                   }
               ]
 }
