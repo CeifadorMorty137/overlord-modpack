@@ -1,0 +1,4 @@
+{
+  "messenger_entity_id": "minecraft:allay",
+  "note": "Replace messenger_entity_id with your custom courier creature EntityType ID once ready."
+}
