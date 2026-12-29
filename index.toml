@@ -14,11 +14,11 @@ hash = "c4bd9a122ec107099ad7810884666cc2addca31c99ab25399e3cf8ac5247922a"
 
 [[files]]
 file = "mods/overlord-core-0.1.0.jar"
-hash = "171bfd5de9d7a32a5ea0f2c5f45a5954758a7752f613911ae7a429beba2708ae"
+hash = "1b1f85e136601a6f49a2b58a77d12bcc4c6574a08ab8a11fbe841e71806c34b7"
 
 [[files]]
 file = "mods/overlord-progression-0.1.0.jar"
-hash = "fb933077ec8c6eecaed10cdedfda201230f164aec06630829c64c02b736e390c"
+hash = "112a861f805ae40930e095adf4b60225914b6cabd60f151a538e1c4f36eb4876"
 
 [[files]]
 file = "mods/overlord-realms-0.1.0.jar"
