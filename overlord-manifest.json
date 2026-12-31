@@ -31,9 +31,9 @@
                   },
                   {
                       "path":  "mods/overlord-core-0.1.0.jar",
-                      "sha256":  "d8e95aca4e7b0dcda558ff956befabc653f55872cc92ca3ac62a5096519fb31e",
+                      "sha256":  "e92d019b63cee79e3d0d98bcaad049c6a1a85b79e5cd4f0c602b1aaac026172e",
                       "url":  "https://raw.githubusercontent.com/CeifadorMorty137/overlord-modpack/main/mods/overlord-core-0.1.0.jar",
-                      "size":  405169
+                      "size":  418742
                   },
                   {
                       "path":  "mods/overlord-lives-0.1.0.jar",
