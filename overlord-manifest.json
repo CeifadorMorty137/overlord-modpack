@@ -43,15 +43,15 @@
                   },
                   {
                       "path":  "mods/overlord-progression-0.1.0.jar",
-                      "sha256":  "d04b1eceba337ebbff39a48b31ce8cc832ca9cb1a938e3890ae3c30007d2ee15",
+                      "sha256":  "8f4c3e76bf07875f6582ee0e3ecf75c8146a4b7e27d3f36656a8d8290648d69a",
                       "url":  "https://raw.githubusercontent.com/CeifadorMorty137/overlord-modpack/main/mods/overlord-progression-0.1.0.jar",
-                      "size":  1371179
+                      "size":  1404881
                   },
                   {
                       "path":  "mods/overlord-realms-0.1.0.jar",
-                      "sha256":  "4e8682a5681135d2cc463b8e1698a85e4c9022a8de14e1c522adfe7ec9de39f1",
+                      "sha256":  "061da409f7b4176b8d11d8ea67c08e09769cc5763a03fa01957eea6ff3e56f8b",
                       "url":  "https://raw.githubusercontent.com/CeifadorMorty137/overlord-modpack/main/mods/overlord-realms-0.1.0.jar",
-                      "size":  388180
+                      "size":  388528
                   },
                   {
                       "path":  "mods/overlord-worlds-0.1.0.jar",
