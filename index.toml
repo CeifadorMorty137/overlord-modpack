@@ -14,20 +14,20 @@ hash = "b6437157657c6f2b1152acd5ea002b2324960156f6e55e157ff6aa53fe2578dd"
 
 [[files]]
 file = "mods/overlord-arsenal-0.1.0.jar"
-hash = "bbdbabff3041c83d034aef3e3b1786263d7084bd48ff6cbf1201077f88dcd771"
+hash = "67ad40414bee78a0880e1b4656e2f989816089ab2979ebe0b0d18b01e23acce8"
 
 [[files]]
 file = "mods/overlord-core-0.1.0.jar"
-hash = "89343e628b36748caf50f21d522447366165b47abed583681f17cd0ee254b8e3"
+hash = "b67a2e586616ccffeeb3af9b5e3458d6353aec066ac6836200955a7b600a9158"
 
 [[files]]
 file = "mods/overlord-progression-0.1.0.jar"
-hash = "e3171e5f3c87b080ddc2cfb54e6cde9fab6d97a0bb604113292260a01bc74fd6"
+hash = "c11fc1c34aa226572a8d24bb9c9fe39e22250bb840b56ae9cb6e01a1e162414e"
 
 [[files]]
 file = "mods/overlord-realms-0.1.0.jar"
-hash = "fcc4f1b0f1e8469437364ce566ba138e290753de89bc93a7c221efccc4943a81"
+hash = "81a210210a776be94342ab6e12a3aeb5eb54d735e303cac3886cb17ba6b7cd14"
 
 [[files]]
 file = "mods/overlord-worlds-0.1.0.jar"
-hash = "9cc70a466d9bf97aa5874a40ac80c90ae0a53fea931c234e913884049ea2f067"
+hash = "76852a79a6265ba6f786a9b1247a9ef0fd2963e0476399af878a8dfb9772592a"
