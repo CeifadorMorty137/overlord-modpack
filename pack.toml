@@ -1,12 +1,12 @@
 name = "Project Overlord"
 author = "CeifadorMorty"
-version = "2.0.0"
+version = "2.4.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "faf438b5dbcf934a5a0c6308581ddafede49cb4850c693abfd993a3f474b1e79"
+hash = "2a3bb344b329ca3ce1ff08c58a3d1c8f7b6682a0d6207f2a54d39a30b23b6e52"
 
 [versions]
 minecraft = "1.21.1"

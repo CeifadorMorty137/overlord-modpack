@@ -1,7 +1,7 @@
 {
     "minecraft_version":  "1.21.1",
     "neoforge_version":  "21.1.268",
-    "pack_version":  "2.0.0",
+    "pack_version":  "2.4.0",
     "server_address":  "play.overlord.local:25565",
     "allow_offline_mode":  true,
     "files":  [
@@ -31,21 +31,21 @@
                   },
                   {
                       "path":  "mods/overlord-core-0.1.0.jar",
-                      "sha256":  "b67a2e586616ccffeeb3af9b5e3458d6353aec066ac6836200955a7b600a9158",
+                      "sha256":  "1b2e56d0d94ed4cf4888d170ec03d38969974ddb14af0129bec59950f40d55d7",
                       "url":  "https://raw.githubusercontent.com/CeifadorMorty137/overlord-modpack/main/mods/overlord-core-0.1.0.jar",
-                      "size":  418350
+                      "size":  491534
                   },
                   {
                       "path":  "mods/overlord-progression-0.1.0.jar",
-                      "sha256":  "c11fc1c34aa226572a8d24bb9c9fe39e22250bb840b56ae9cb6e01a1e162414e",
+                      "sha256":  "b4669a4610d11dcdb50097306b6fcb5f52ffadf6e45beeda0763c5d1b3b3b895",
                       "url":  "https://raw.githubusercontent.com/CeifadorMorty137/overlord-modpack/main/mods/overlord-progression-0.1.0.jar",
-                      "size":  1463646
+                      "size":  1490779
                   },
                   {
                       "path":  "mods/overlord-realms-0.1.0.jar",
-                      "sha256":  "81a210210a776be94342ab6e12a3aeb5eb54d735e303cac3886cb17ba6b7cd14",
+                      "sha256":  "3fe25b8364b397b287805e1fe94d6622fad7fcf71a9c0b360ccef9e96ffb0ae0",
                       "url":  "https://raw.githubusercontent.com/CeifadorMorty137/overlord-modpack/main/mods/overlord-realms-0.1.0.jar",
-                      "size":  531918
+                      "size":  570894
                   },
                   {
                       "path":  "mods/overlord-worlds-0.1.0.jar",
